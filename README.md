@@ -7,7 +7,7 @@ Voice dictation and call transcription for Windows. Hold a shortcut, speak, then
 ## Getting started
 
 1. Download `InSpeak-Setup-<version>.exe` from Releases and run it.
-2. Follow three short steps: choose your language and microphone, download the speech model (about 670 MB) and try a test dictation.
+2. Follow three short steps: choose your language and microphone, download the speech model (about 660 MB) and try a test dictation.
 3. Click a text field in the application you want to use. Hold **Ctrl + Win**, speak, then release the keys to insert your dictation.
 
 Requires **Windows 11 or Windows 10 version 2004 or later, x64**, a microphone, and internet access for the initial model download. You can choose a different keyboard or mouse shortcut in settings.
@@ -16,7 +16,7 @@ Requires **Windows 11 or Windows 10 version 2004 or later, x64**, a microphone, 
 
 - Recognizes speech locally in 25 European languages, including Polish and English, with automatic language detection and punctuation.
 - Shows a floating widget with recording levels, your words while you speak and processing status.
-- Transcribes Teams, Discord and browser calls: click **REC** on the widget. Your microphone is "Me", the sound of other apps is "Others". Save the transcript as a TXT file when you stop.
+- Transcribes Teams, Discord and browser calls: click **REC** on the widget. Your microphone is "Me", the sound of other apps is "Others". With an optional download (about 121 MB) it tells the others apart as "Person 1", "Person 2" and so on. Save the transcript as a TXT file when you stop.
 - Keeps a searchable local history so you can copy or correct earlier dictations.
 - Writes names, acronyms and project terms your way with your own dictionary, and suggests words from your corrections.
 - Supports push-to-talk and hands-free shortcuts.
