@@ -17,8 +17,8 @@ Requires **Windows 11 or Windows 10 version 2004 or later, x64**, a microphone, 
 - Recognizes speech locally in 25 European languages, including Polish and English, with automatic language detection and punctuation.
 - Shows a floating widget with recording levels, your words while you speak and processing status.
 - Transcribes Teams, Discord and browser calls: click **REC** on the widget. Your microphone is "Me", the sound of other apps is "Others". With an optional download (about 121 MB) it tells the others apart as "Person 1", "Person 2" and so on. Every call is saved in its own folder on your PC, if you choose with its sound, and opens in a player that follows the transcript.
-- Keeps a searchable local history so you can copy or correct earlier dictations.
-- Writes names, acronyms and project terms your way with your own dictionary, and suggests words from your corrections.
+- Keeps a searchable local history so you can copy or correct earlier dictations. If the microphone disconnects while you speak, the text so far is kept.
+- Writes names, acronyms and project terms your way: words from your own dictionary are preferred while speech is recognized. It also suggests words from your corrections.
 - Supports push-to-talk and hands-free shortcuts.
 
 Speech recognition works offline after the model download. Recordings, history and dictionary stay on your PC. The sound of calls is saved only after you turn it on.
